@@ -4,10 +4,10 @@ import Hero from './components/Hero';
 import Skills from './components/Skills';
 import About from './components/About';
 import Projects from './components/Projects';
-import GitHubRepos from './components/GitHubRepos';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import BackToTop from './components/BackToTop';
+import Certifications from './components/Certifications';
 
 function App() {
   return (
@@ -17,7 +17,7 @@ function App() {
       <About />
       <Skills />
       <Projects />
-      <GitHubRepos />
+      <Certifications />
       <Contact />
       <Footer />
       <BackToTop />

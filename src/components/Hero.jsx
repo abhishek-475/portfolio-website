@@ -6,7 +6,7 @@ import profileImage from '../assets/hero.png';
 
 const Hero = () => {
   const stats = [
-    { value: '2+', label: 'Years Experience' },
+    { value: '1+', label: 'Years Experience' },
     { value: '6+', label: 'Projects Completed' },
     { value: '100%', label: 'User Focused' },
   ];
