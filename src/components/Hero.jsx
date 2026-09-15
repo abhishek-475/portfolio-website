@@ -7,7 +7,7 @@ import profileImage from '../assets/hero.png';
 const Hero = () => {
   const stats = [
     { value: '1+', label: 'Years Experience' },
-    { value: '6+', label: 'Projects Completed' },
+    { value: '4+', label: 'Projects Completed' },
     { value: '100%', label: 'User Focused' },
   ];
 
@@ -67,7 +67,7 @@ const Hero = () => {
 
             {/* Social & Contact Links */}
             <div className="flex gap-4 pt-4 flex-wrap">
-              <a href="https://github.com/abhishekpavithran" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary transition-colors">
+              <a href="https://github.com/abhishek-475" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary transition-colors">
                 <FaGithub className="w-6 h-6" />
               </a>
               <a href="https://linkedin.com/in/abhishekpavithran" target="_blank" rel="noopener noreferrer" className="text-gray-600 hover:text-primary transition-colors">

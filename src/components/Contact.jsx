@@ -59,7 +59,7 @@ const Contact = () => {
   const contactInfo = [
     { icon: FaEnvelope, label: 'Email', value: 'abhishekpavi6@gmail.com', link: 'mailto:abhishekpavi6@gmail.com' },
     { icon: FaPhone, label: 'Phone', value: '+91 7356629346', link: 'tel:+917356629346' },
-    { icon: FaMapMarkerAlt, label: 'Location', value: 'Vadakara, Kerala', link: null },
+    { icon: FaMapMarkerAlt, label: 'Location', value: 'Kozhikode, Kerala', link: null },
   ];
 
   return (

@@ -3,7 +3,9 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Skills from './components/Skills';
 import About from './components/About';
+import Experience from './components/Experience';
 import Projects from './components/Projects';
+import GitHubRepos from './components/GitHubRepos';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import BackToTop from './components/BackToTop';
@@ -16,7 +18,9 @@ function App() {
       <Hero />
       <About />
       <Skills />
+      <Experience />
       <Projects />
+      <GitHubRepos />
       <Certifications />
       <Contact />
       <Footer />

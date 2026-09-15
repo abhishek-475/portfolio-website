@@ -34,7 +34,16 @@ export const projectsData = [
   liveUrl: "https://raynott-hospital-frontend.vercel.app/",
   category: "Full Stack",
   featured: true,
+},
+  {
+  id: 4,
+  title: "Ekart – Full Stack E-Commerce Platform",
+  description: "Built a full-stack e-commerce platform with Angular on the frontend and Node.js/Express/MongoDB on the backend. Implemented JWT-secured cart and wishlist APIs, reusable Angular services for centralized API communication, and RxJS BehaviorSubject-driven state management, deployed on Vercel and Render.",
+  technologies: ["Angular", "TypeScript", "Node.js", "Express.js", "MongoDB", "JWT"],
+  image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop",
+  githubUrl: "https://github.com/abhishek-475/Ekart_mean",
+  liveUrl: "https://ekart-angular-frontend.vercel.app/",
+  category: "Full Stack",
+  featured: true,
 }
-
-  
 ];

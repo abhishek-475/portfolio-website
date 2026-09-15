@@ -13,7 +13,7 @@ const Navbar = () => {
       setScrolled(window.scrollY > 50);
       
       // Detect which section is in view
-      const sections = ['home', 'about', 'projects', 'github', 'contact'];
+      const sections = ['home', 'about', 'skills', 'experience', 'projects', 'github', 'certifications', 'contact'];
       const scrollPosition = window.scrollY + 120; // Offset for better detection
       
       for (const section of sections) {
@@ -50,6 +50,7 @@ const Navbar = () => {
     { name: 'Home', href: '#home', id: 'home' },
     { name: 'About', href: '#about', id: 'about' },
     { name: 'Skills', href: '#skills', id: 'skills' },
+    { name: 'Experience', href: '#experience', id: 'experience' },
     { name: 'Projects', href: '#projects', id: 'projects' },
     { name: 'GitHub', href: '#github', id: 'github' },
     { name: 'Contact', href: '#contact', id: 'contact' },

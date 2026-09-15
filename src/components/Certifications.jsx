@@ -26,6 +26,13 @@ function Certifications() {
             year: '2025',
             link: 'https://drive.google.com/file/d/1xXezoXVkGHjgEXOZg7qEIZrKuJ-NB2Jo/view?usp=sharing',
         },
+        
+        {
+            title: 'Software Engineering Job Simulation',
+            issuer: 'Wells Fargo (Forage)',
+            year: '2026',
+            link: 'https://drive.google.com/file/d/1D7JaTDlT2XiGF6_C8mgI41Yi242lbC8M/view?usp=sharing',
+        },
     ];
 
     return (
@@ -45,7 +52,7 @@ function Certifications() {
                     </p>
                 </div>
 
-                <div className="grid sm:grid-cols-2 gap-6">
+                <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
                     {certifications.map((cert, index) => (
                         <div
                             key={index}
@@ -65,14 +72,20 @@ function Certifications() {
                                 </span>
                             </div>
 
-                            <a
-                                href={cert.link}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-block mt-5 text-blue-600 font-medium hover:underline"
-                            >
-                                View Certificate →
-                            </a>
+                            {cert.link ? (
+                                <a
+                                    href={cert.link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="inline-block mt-5 text-blue-600 font-medium hover:underline"
+                                >
+                                    View Certificate →
+                                </a>
+                            ) : (
+                                <span className="inline-block mt-5 text-gray-400 font-medium">
+                                    Certificate available on request
+                                </span>
+                            )}
                         </div>
                     ))}
                 </div>

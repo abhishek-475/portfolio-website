@@ -12,6 +12,7 @@ import {
   FaServer,
   FaTools,
   FaShieldAlt,
+  FaJava,
 } from 'react-icons/fa';
 import {
   SiTailwindcss,
@@ -40,6 +41,7 @@ const Skills = () => {
       skills: [
         { name: 'Node.js', icon: FaNodeJs, color: '#339933' },
         { name: 'Express.js', icon: SiExpress, color: '#000000' },
+        { name: 'Java / Spring Boot', icon: FaJava, color: '#E76F00' },
         { name: 'JWT Auth', icon: FaShieldAlt, color: '#000000' },
         { name: 'RESTful APIs', icon: FaServer, color: '#6B7280' },
         { name: 'MVC Architecture', icon: FaTools, color: '#6B7280' },
